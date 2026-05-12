@@ -1,0 +1,19 @@
+{
+  "name": "ITHRUS TS3 SERVER",
+  "image": null,
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "forwardPorts": [10011, 30033],
+  "portsAttributes": {
+    "10011": {
+      "label": "ITHRUS TS3 - ServerQuery",
+      "visibility": "public"
+    },
+    "30033": {
+      "label": "ITHRUS TS3 - FileTransfer",
+      "visibility": "public"
+    }
+  },
+  "postCreateCommand": "echo '=== ITHRUS TS3 SERVER READY ===' && echo 'Text-only TS3 server running inside Codespaces'"
+}
